@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú | El Encanto Gourmet | Cocina Internacional de Autor</title>
+    <meta name="description" content="Explora nuestro menú exclusivo de cocina internacional y platos de autor en El Encanto Gourmet. Descubre creaciones únicas con ingredientes de la más alta calidad.">
+    <meta name="keywords" content="menú restaurante Medellín, platos gourmet, cocina internacional, carta restaurante, alta cocina">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Crimson+Text:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" role="banner">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" aria-label="Ir a la página de inicio">
+                    <h1>El Encanto <span>Gourmet</span></h1>
+                </a>
+            </div>
+            <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="navigation" id="navigation" role="navigation">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="menu.html" class="active">Menú</a></li>
+                    <li><a href="reservas.html">Reservas</a></li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header" role="region" aria-label="Encabezado de página de menú">
+        <div class="container">
+            <div class="page-header-content" data-animate="fade-up">
+                <h1>Nuestro Menú</h1>
+                <p>Descubre nuestras creaciones culinarias, donde la tradición se encuentra con la innovación en cada plato.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Navigation -->
+    <section class="menu-navigation" role="navigation" aria-label="Navegación del menú">
+        <div class="container">
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="entradas">Entradas</button>
+                <button class="category-btn" data-category="platos-principales">Platos Principales</button>
+                <button class="category-btn" data-category="postres">Postres</button>
+                <button class="category-btn" data-category="bebidas">Bebidas</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Items -->
+    <section class="menu-items" role="region" aria-label="Elementos del menú">
+        <div class="container">
+            <!-- Entradas -->
+            <div class="menu-category active" id="entradas">
+                <h2 class="category-title" data-animate="fade-up">Entradas</h2>
+                <div class="menu-grid">
+                    <div class="menu-card" data-animate="fade-up">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Tartar de Atún con Aguacate">
+                            <div class="card-overlay">
+                                <button class="btn-view" data-item="tartar-atun">Ver Detalles</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Tartar de Atún con Aguacate</h3>
+                            <p>Atún de aleta amarilla marinado en salsa de soja y jengibre, servido con aguacate hass y chips de batata.</p>
+                            <div class="card-price">$42.000</div>
+                        </div>
+                    </div>
+                    <div class="menu-card" data-animate="fade-up" data-delay="100">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Carpaccio de Res con Rúcula">
+                            <div class="card-overlay">
+                                <button class="btn-view" data-item="carpaccio-res">Ver Detalles</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Carpaccio de Res con Rúcula</h3>
+                            <p>Finas láminas de lomo Angus con rúcula, alcaparras, parmesano y aceite de trufa blanca.</p>
+                            <div class="card-price">$38.000</div>
+                        </div>
+                    </div>
+                    <div class="menu-card" data-animate="fade-up" data-delay="200">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1626700051175-6818013e0571?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Bruschetta de Tomate y Albahaca">
+                            <div class="card-overlay">
+                                <button class="btn-view" data-item="bruschetta-tomate">Ver Detalles</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Bruschetta de Tomate y Albahaca</h3>
+                            <p>Pan artesanal tostado con tomate heirloom, albahaca fresca, ajo y aceite de oliva extra virgen.</p>
+                            <div class="card-price">$26.000</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Platos Principales -->
+            <div class="menu-category" id="platos-principales">
+                <h2 class="category-title" data-animate="fade-up">Platos Principales</h2>
+                <div class="menu-grid">
+                    <div class="menu-card" data-animate="fade-up">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Lomo de Res en Salsa de Vino Tinto">
+                            <div class="card-overlay">
+                                <button class="btn-view" data-item="lomo-res">Ver Detalles</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Lomo de Res en Salsa de Vino Tinto</h3>
+                            <p>Corte premium de lomo Angus 180 días, cocido a punto perfecto y acompañado de reducción de vino tinto y vegetales asados.</p>
+                            <div class="card-price">$68.000</div>
+                        </div>
+                    </div>
+                    <div class="menu-card" data-animate="fade-up" data-delay="100">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1606755962773-d324e3833245?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Risotto de Hongos Silvestres">
+                            <div class="card-overlay">
+                                <button class="btn-view" data-item="risotto-hongos">Ver Detalles</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Risotto de Hongos Silvestres</h3>
+                            <p>Arroz arbóreo cremoso con mezcla de hongos porcini, shiitake y trufa negra, terminado con parmesano reggiano.</p>
+                            <div class="card-price">$38.000</div>
+                        </div>
+                    </div>
+                    <div class="menu-card" data-animate="fade-up" data-delay="200">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80" alt="Salmón a la Plancha con Salsa de Eneldo">
+                            <div class="card-overlay">
+                                <button class="btn-view" data-item="salmon-eneldo">Ver Detalles</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Salmón a la Plancha con Salsa de Eneldo</h3>
+                            <p>Salmón noruego salvaje con piel crujiente, acompañado de puré de coliflor y salsa de eneldo y limón.</p>
+                            <div class="card-price">$52.000</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Postres -->
+            <div class="menu-category" id="postres">
+                <h2 class="category-title" data-animate="fade-up">Postres</h2>
+                <div class="menu-grid">
+                    <div class="menu-card" data-animate="fade-up">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Volcán de Chocolate con Helado de Vainilla">
+                            <div class="card-overlay">
+                                <button class="btn-view" data-item="volcan-chocolate">Ver Detalles</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Volcán de Chocolate con Helado de Vainilla</h3>
+                            <p>Torta de chocolate fundente con corazón líquido, acompañada de helado artesanal de vainilla de Madagascar.</p>
+                            <div class="card-price">$24.000</div>
+                        </div>
+                    </div>
+                    <div class="menu-card" data-animate="fade-up" data-delay="100">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80" alt="Tiramisú Clásico">
+                            <div class="card-overlay">
+                                <button class="btn-view" data-item="tiramisu">Ver Detalles</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Tiramisú Clásico</h3>
+                            <p>Postre italiano tradicional con capas de bizcocho de soletilla embebido en café, crema de mascarpone y cacao en polvo.</p>
+                            <div class="card-price">$22.000</div>
+                        </div>
+                    </div>
+                    <div class="menu-card" data-animate="fade-up" data-delay="200">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80" alt="Crème Brûlée de Vainilla">
+                            <div class="card-overlay">
+                                <button class="btn-view" data-item="creme-brulee">Ver Detalles</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Crème Brûlée de Vainilla</h3>
+                            <p>Crema de vainilla aromática con una fina capa de caramelo crujiente, acompañada de frutos rojos.</p>
+                            <div class="card-price">$20.000</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bebidas -->
+            <div class="menu-category" id="bebidas">
+                <h2 class="category-title" data-animate="fade-up">Bebidas</h2>
+                <div class="menu-grid">
+                    <div class="menu-card" data-animate="fade-up">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80" alt="Selección de Vinos Tintos">
+                            <div class="card-overlay">
+                                <button class="btn-view" data-item="vinos-tintos">Ver Detalles</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Selección de Vinos Tintos</h3>
+                            <p>Catálogo exclusivo de vinos tintos nacionales e internacionales, cuidadosamente seleccionados para maridar con nuestros platos.</p>
+                            <div class="card-price">Desde $35.000</div>
+                        </div>
+                    </div>
+                    <div class="menu-card" data-animate="fade-up" data-delay="100">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Cócteles Signature">
+                            <div class="card-overlay">
+                                <button class="btn-view" data-item="cocteles-signature">Ver Detalles</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Cócteles Signature</h3>
+                            <p>Creaciones exclusivas de nuestro mixólogo, utilizando licores premium y ingredientes frescos de temporada.</p>
+                            <div class="card-price">$28.000</div>
+                        </div>
+                    </div>
+                    <div class="menu-card" data-animate="fade-up" data-delay="200">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Jugos Naturales y Aguas Infusionadas">
+                            <div class="card-overlay">
+                                <button class="btn-view" data-item="jugos-naturales">Ver Detalles</button>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Jugos Naturales y Aguas Infusionadas</h3>
+                            <p>Selección de bebidas refrescantes sin alcohol, preparadas con frutas y hierbas frescas.</p>
+                            <div class="card-price">$12.000</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-reservations" role="region" aria-labelledby="reservas-titulo-menu">
+        <div class="container">
+            <div class="cta-content" data-animate="zoom-in">
+                <h2 id="reservas-titulo-menu">¿Listo para una <span>experiencia gastronómica?</span></h2>
+                <p>Reserva tu mesa y déjate sorprender por nuestros sabores únicos y servicio excepcional.</p>
+                <a href="reservas.html" class="btn btn-primary" aria-label="Hacer reserva en El Encanto Gourmet">Reservar Mesa</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contacto" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3>El Encanto <span>Gourmet</span></h3>
+                    </div>
+                    <p>Restaurante de cocina internacional y platos de autor en el corazón de Medellín, donde cada comida es una experiencia única.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Síguenos en Instagram">Instagram</a>
+                        <a href="#" aria-label="Síguenos en Facebook">Facebook</a>
+                        <a href="#" aria-label="Síguenos en Twitter">Twitter</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Horarios</h4>
+                    <ul>
+                        <li>Lunes a Jueves: 12:00 - 15:00 / 18:00 - 23:00</li>
+                        <li>Viernes y Sábado: 12:00 - 16:00 / 18:00 - 00:00</li>
+                        <li>Domingo: 12:00 - 17:00</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li>Dirección: Carrera 37 #10-25, El Poblado, Medellín</li>
+                        <li>Teléfono: +57 (4) 444 1234</li>
+                        <li>Email: info@elencantogourmet.com</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="menu.html">Menú</a></li>
+                        <li><a href="reservas.html">Reservas</a></li>
+                        <li><a href="index.html#nosotros">Nosotros</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 El Encanto Gourmet. Todos los derechos reservados.</p>
+                <p class="developer-credit">
+                    Plantilla desarrollada por <a href="https://aurea-web.com" target="_blank" rel="noopener">Áurea Web</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Menu Items -->
+    <div class="modal-overlay" id="item-modal" role="dialog" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Cerrar modal">×</button>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modal-img" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modal-title">Título del Plato</h2>
+                    <span class="modal-category" id="modal-category">Categoría</span>
+                    <p id="modal-description">Descripción detallada del plato.</p>
+                    <div class="modal-ingredients">
+                        <h3>Ingredientes</h3>
+                        <ul id="modal-ingredients-list">
+                            <!-- Ingredients will be added dynamically -->
+                        </ul>
+                    </div>
+                    <div class="modal-price" id="modal-price">$0</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

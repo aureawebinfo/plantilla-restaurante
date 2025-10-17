@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservas | El Encanto Gourmet | Medellín</title>
+    <meta name="description" content="Reserva tu mesa en El Encanto Gourmet, el restaurante de cocina internacional y platos de autor en Medellín. Vive una experiencia gastronómica única.">
+    <meta name="keywords" content="reservas restaurante Medellín, reservar mesa, restaurante elegante, cena especial, El Encanto Gourmet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Crimson+Text:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" role="banner">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" aria-label="Ir a la página de inicio">
+                    <h1>El Encanto <span>Gourmet</span></h1>
+                </a>
+            </div>
+            <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="navigation" id="navigation" role="navigation">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="menu.html">Menú</a></li>
+                    <li><a href="reservas.html" class="active">Reservas</a></li>
+                    <li><a href="index.html#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header" role="region" aria-label="Encabezado de página de reservas">
+        <div class="container">
+            <div class="page-header-content" data-animate="fade-up">
+                <h1>Reserva tu Mesa</h1>
+                <p>Garantiza tu experiencia gastronómica en El Encanto Gourmet. Completa el formulario y nos pondremos en contacto contigo para confirmar tu reserva.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Form -->
+    <section class="reservation-form" role="region" aria-labelledby="form-titulo">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-info" data-animate="fade-right">
+                    <h2 id="form-titulo">Información de Reserva</h2>
+                    <p>Para garantizar la mejor experiencia, te recomendamos realizar tu reserva con al menos 24 horas de anticipación. Para grupos de más de 8 personas, contáctanos directamente.</p>
+                    
+                    <div class="info-cards">
+                        <div class="info-card">
+                            <h3>Horarios de Atención</h3>
+                            <ul>
+                                <li>Lunes a Jueves: 12:00 - 15:00 / 18:00 - 23:00</li>
+                                <li>Viernes y Sábado: 12:00 - 16:00 / 18:00 - 00:00</li>
+                                <li>Domingo: 12:00 - 17:00</li>
+                            </ul>
+                        </div>
+                        <div class="info-card">
+                            <h3>Políticas de Reserva</h3>
+                            <ul>
+                                <li>Confirmaremos tu reserva vía telefónica o correo electrónico</li>
+                                <li>Para cancelaciones, notificar con 4 horas de anticipación</li>
+                                <li>Mesa reservada por máximo 2 horas en horario pico</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="reservation-form-content" id="reservationForm" data-animate="fade-left">
+                    <div class="form-group">
+                        <label for="name">Nombre Completo *</label>
+                        <input type="text" id="name" name="name" required aria-required="true">
+                        <span class="error-message" id="name-error"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico *</label>
+                        <input type="email" id="email" name="email" required aria-required="true">
+                        <span class="error-message" id="email-error"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Teléfono *</label>
+                        <input type="tel" id="phone" name="phone" required aria-required="true">
+                        <span class="error-message" id="phone-error"></span>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Fecha *</label>
+                            <input type="date" id="date" name="date" required aria-required="true" min="">
+                            <span class="error-message" id="date-error"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="time">Hora *</label>
+                            <select id="time" name="time" required aria-required="true">
+                                <option value="">Selecciona una hora</option>
+                                <option value="12:00">12:00 PM</option>
+                                <option value="12:30">12:30 PM</option>
+                                <option value="13:00">1:00 PM</option>
+                                <option value="13:30">1:30 PM</option>
+                                <option value="14:00">2:00 PM</option>
+                                <option value="14:30">2:30 PM</option>
+                                <option value="18:00">6:00 PM</option>
+                                <option value="18:30">6:30 PM</option>
+                                <option value="19:00">7:00 PM</option>
+                                <option value="19:30">7:30 PM</option>
+                                <option value="20:00">8:00 PM</option>
+                                <option value="20:30">8:30 PM</option>
+                                <option value="21:00">9:00 PM</option>
+                                <option value="21:30">9:30 PM</option>
+                                <option value="22:00">10:00 PM</option>
+                            </select>
+                            <span class="error-message" id="time-error"></span>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="guests">Número de Personas *</label>
+                        <select id="guests" name="guests" required aria-required="true">
+                            <option value="">Selecciona cantidad</option>
+                            <option value="1">1 persona</option>
+                            <option value="2">2 personas</option>
+                            <option value="3">3 personas</option>
+                            <option value="4">4 personas</option>
+                            <option value="5">5 personas</option>
+                            <option value="6">6 personas</option>
+                            <option value="7">7 personas</option>
+                            <option value="8">8 personas</option>
+                            <option value="9">9 personas</option>
+                            <option value="10">10 personas</option>
+                            <option value="more">Más de 10 personas</option>
+                        </select>
+                        <span class="error-message" id="guests-error"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="occasion">Ocasión Especial (Opcional)</label>
+                        <select id="occasion" name="occasion">
+                            <option value="">Selecciona una opción</option>
+                            <option value="anniversary">Aniversario</option>
+                            <option value="birthday">Cumpleaños</option>
+                            <option value="business">Reunión de negocios</option>
+                            <option value="celebration">Celebración</option>
+                            <option value="date">Cita romántica</option>
+                            <option value="other">Otro</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Mensaje Adicional (Opcional)</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Alergias alimentarias, preferencias de ubicación, requerimientos especiales..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-full">Reservar Mesa</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Info -->
+    <section class="contact-info" role="region" aria-labelledby="contacto-titulo">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <h2 id="contacto-titulo">Información de Contacto</h2>
+                <p>También puedes contactarnos directamente para realizar tu reserva o resolver cualquier inquietud.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-item" data-animate="fade-up">
+                    <div class="contact-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"/>
+                        </svg>
+                    </div>
+                    <h3>Dirección</h3>
+                    <p>Carrera 37 #10-25, El Poblado<br>Medellín, Colombia</p>
+                </div>
+                <div class="contact-item" data-animate="fade-up" data-delay="100">
+                    <div class="contact-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                        </svg>
+                    </div>
+                    <h3>Email</h3>
+                    <p>info@elencantogourmet.com<br>reservas@elencantogourmet.com</p>
+                </div>
+                <div class="contact-item" data-animate="fade-up" data-delay="200">
+                    <div class="contact-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20 15.5c-1.25 0-2.45-.2-3.57-.57-.35-.11-.74-.03-1.02.24l-2.2 2.2c-2.83-1.44-5.15-3.75-6.59-6.59l2.2-2.21c.28-.26.36-.65.25-1C8.7 6.45 8.5 5.25 8.5 4c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.5c0-.55-.45-1-1-1zM12 3v10l3-3h6V3h-9z"/>
+                        </svg>
+                    </div>
+                    <h3>Teléfono</h3>
+                    <p>+57 (4) 444 1234<br>+57 310 123 4567</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contacto" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <h3>El Encanto <span>Gourmet</span></h3>
+                    </div>
+                    <p>Restaurante de cocina internacional y platos de autor en el corazón de Medellín, donde cada comida es una experiencia única.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Síguenos en Instagram">Instagram</a>
+                        <a href="#" aria-label="Síguenos en Facebook">Facebook</a>
+                        <a href="#" aria-label="Síguenos en Twitter">Twitter</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Horarios</h4>
+                    <ul>
+                        <li>Lunes a Jueves: 12:00 - 15:00 / 18:00 - 23:00</li>
+                        <li>Viernes y Sábado: 12:00 - 16:00 / 18:00 - 00:00</li>
+                        <li>Domingo: 12:00 - 17:00</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li>Dirección: Carrera 37 #10-25, El Poblado, Medellín</li>
+                        <li>Teléfono: +57 (4) 444 1234</li>
+                        <li>Email: info@elencantogourmet.com</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="menu.html">Menú</a></li>
+                        <li><a href="reservas.html">Reservas</a></li>
+                        <li><a href="index.html#nosotros">Nosotros</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 El Encanto Gourmet. Todos los derechos reservados.</p>
+                <p class="developer-credit">
+                    Plantilla desarrollada por <a href="https://aurea-web.com" target="_blank" rel="noopener">Áurea Web</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="success-modal" role="dialog" aria-labelledby="success-title" aria-hidden="true">
+        <div class="modal-content success-modal">
+            <button class="modal-close" aria-label="Cerrar modal">×</button>
+            <div class="modal-body">
+                <div class="success-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                    </svg>
+                </div>
+                <h2 id="success-title">¡Reserva Enviada con Éxito!</h2>
+                <p>Hemos recibido tu solicitud de reserva. Nos pondremos en contacto contigo dentro de las próximas 2 horas para confirmar los detalles.</p>
+                <p>Si tienes alguna pregunta, no dudes en contactarnos al <strong>+57 (4) 444 1234</strong>.</p>
+                <div class="modal-actions">
+                    <button class="btn btn-primary" id="close-success-modal">Aceptar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
